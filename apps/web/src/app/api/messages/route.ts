@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server'
-import { addMessage, readMessages } from '@/src/lib/messages'
+import { addMessage, readMessages } from '@/lib/messages'
 
 export async function GET() {
   return NextResponse.json(readMessages())

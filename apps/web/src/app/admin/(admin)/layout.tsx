@@ -33,6 +33,7 @@ export default function AdminLayout({
     { href: "/admin/tenants", label: "Tenants", icon: Users },
     { href: "/admin/subscriptions", label: "Subscriptions", icon: CreditCard },
     { href: "/admin/messages", label: "Messages", icon: Mail },
+    { href: "/admin/fdms", label: "FDMS Tools", icon: Settings },
     { href: "/admin/settings", label: "Settings", icon: Settings },
   ];
   return (

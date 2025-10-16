@@ -30,6 +30,7 @@ import {
   Users,
   MessageCircle,
 } from "lucide-react";
+import Link from "next/link";
 
 const contactMethods = [
   {
@@ -173,6 +174,8 @@ export default function Contact() {
         alert("Failed to send message. Please try again.");
       }
     } catch (error) {
+      console.log("COntact errror occured : ", error);
+
       alert("An error occurred. Please try again.");
     } finally {
       setIsLoading(false);
@@ -194,7 +197,7 @@ export default function Contact() {
               variants={fadeInUp}
               className="text-5xl lg:text-6xl font-bold mb-6"
             >
-              Let's{" "}
+              {"Let's "}
               <span className="bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent">
                 Connect
               </span>
@@ -310,9 +313,9 @@ export default function Contact() {
               <div>
                 <h2 className="text-3xl font-bold mb-4">Send Us a Message</h2>
                 <p className="text-slate-600 dark:text-slate-300 text-lg">
-                  Fill out the form below and we'll get back to you within 2
+                  {`Fill out the form below and we'll get back to you within 2
                   business hours. For urgent matters, call our emergency support
-                  line.
+                  line.`}
                 </p>
               </div>
 
@@ -329,8 +332,8 @@ export default function Contact() {
                         Message Sent Successfully!
                       </h3>
                       <p className="text-slate-600 dark:text-slate-300 mb-6">
-                        Thank you for contacting ZIMRA Fiscal. We'll get back to
-                        you shortly.
+                        {` Thank you for contacting ZIMRA Fiscal. We'll get back to
+                        you shortly.`}
                       </p>
                       <Button
                         onClick={() => setIsSubmitted(false)}
@@ -340,7 +343,7 @@ export default function Contact() {
                         Send Another Message
                       </Button>
                       <Button asChild>
-                        <a href="/">Return Home</a>
+                        <Link href="/">Return Home</Link>
                       </Button>
                     </motion.div>
                   ) : (

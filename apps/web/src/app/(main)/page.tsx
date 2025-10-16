@@ -177,7 +177,7 @@ export default function Home() {
                       </div>
                     </div>
                     <p className="text-slate-700 dark:text-slate-300 italic">
-                      "{testimonial.quote}"
+                      {`"${testimonial.quote}" `}
                     </p>
                   </CardContent>
                 </Card>
@@ -238,7 +238,7 @@ export default function Home() {
                 variants={fadeInUp}
                 className="text-xl text-slate-600 dark:text-slate-300"
               >
-                Have questions? We'd love to hear from you
+                {`Have questions? We'd love to hear from you`}
               </motion.p>
             </motion.div>
 
@@ -345,6 +345,8 @@ function ContactForm() {
         alert("Failed to send message. Please try again.");
       }
     } catch (error) {
+      console.log(error);
+
       alert("An error occurred. Please try again.");
     } finally {
       setIsLoading(false);

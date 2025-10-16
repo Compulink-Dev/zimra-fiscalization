@@ -55,6 +55,8 @@ export default function AdminAuth() {
         setError("Invalid email or password. Please try again.");
       }
     } catch (error) {
+      console.log(error);
+
       setError("An error occurred during login. Please try again.");
     } finally {
       setIsLoading(false);
@@ -123,6 +125,8 @@ export default function AdminAuth() {
         setError(data.message || "Registration failed. Please try again.");
       }
     } catch (error) {
+      console.log(error);
+
       setError("An error occurred during registration. Please try again.");
     } finally {
       setIsLoading(false);
